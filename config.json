@@ -1,0 +1,27 @@
+{
+    "app_name": "Water Potability Prediction System",
+    "version": "1.0.0",
+    "description": "AI-powered drinking water quality prediction and monitoring system",
+    "author": "WaterAI Team",
+    "api_port": 8000,
+    "dashboard_port": 8501,
+    "model_config": {
+        "max_models": 10,
+        "max_runtime_secs": 120,
+        "balance_classes": true
+    },
+    "water_quality_standards": {
+        "ph_min": 6.5,
+        "ph_max": 8.5,
+        "tds_max": 300,
+        "bod_max": 3,
+        "do_min": 5,
+        "turbidity_max": 5,
+        "iron_max": 0.3,
+        "fluoride_max": 1.5,
+        "sulfate_max": 200,
+        "chloride_max": 250,
+        "nitrate_max": 45,
+        "lead_max": 0.01
+    }
+}
